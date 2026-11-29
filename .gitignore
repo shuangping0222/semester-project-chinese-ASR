@@ -5,3 +5,4 @@
 .DS_Store
 .ipynb_checkpoints/
 /model_outputs/
+/test_set.tar.gz
